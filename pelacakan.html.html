@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id"><!-- Head sama, tambah <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> --></html>
+<body>
+    <!-- Header -->
+    <main>
+        <h1>Pelacakan Harian</h1>
+        <form>
+            <label>Makanan Hari Ini: <input type="text" id="makanan"></label>
+            <label>Gejala (misal: jerawat, haid tidak teratur): <textarea id="gejala"></textarea></label>
+            <button type="button" onclick="simpanPelacakan()">Simpan</button>
+        </form>
+        <canvas id="chartGejala" width="400" height="200"></canvas> <!-- Grafik sederhana -->
+    </main>
+    <script src="script.js"></script>
+    <script>
+        // Contoh grafik dengan Chart.js
+        const ctx = document.getElementById('chartGejala').getContext('2d');
+        const logs = JSON.parse(localStorage.getItem('pelacakan') || '[]');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: logs.map(log => log.tanggal),
+                datasets: [{ label: 'Gejala Intensity (skala 1-10)', data: logs.map(() => Math.random()*10) }] // Ganti dengan data nyata
+            }
+        });
+    </script>
+</body>
+</html>

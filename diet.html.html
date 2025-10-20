@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id"><!-- Head sama --></html>
+<body>
+    <!-- Header -->
+    <main>
+        <h1>Panduan Diet Personal</h1>
+        <form id="dietForm">
+            <label>Usia: <input type="number" id="usia"></label>
+            <label>Berat Badan (kg): <input type="number" id="berat"></label>
+            <label>Aktivitas: <select id="aktivitas"><option>Sedentari</option><option>Aktif</option></select></label>
+            <button type="button" onclick="generateDiet()">Generate Panduan</button>
+        </form>
+        <div id="rekomendasi" class="rekomendasi"></div>
+    </main>
+    <script>
+        function generateDiet() {
+            const usia = document.getElementById('usia').value;
+            const berat = document.getElementById('berat').value;
+            const aktivitas = document.getElementById('aktivitas').value;
+            let kaloriHarian = (berat * 25) + (usia > 30 ? -200 : 0); // Rumus sederhana, bukan medis akurat
+            document.getElementById('rekomendasi').innerHTML = `
+                <h3>Rekomendasi untuk Anda:</h3>
+                <p>Kalori harian: ${kaloriHarian} kcal. Fokus: Rendah GI, tinggi protein nabati (tempe, tahu), sayur (bayam, kangkung). Hindari gula berlebih.</p>
+                <p>Contoh menu: Sarapan - Oatmeal dengan buah; Makan siang - Nasi merah + ikan + sayur.</p>
+            `;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCOS Sehat Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="disclaimer-popup" class="popup">
+        <div class="popup-content">
+            <h2>Disclaimer</h2>
+            <p>Aplikasi ini untuk edukasi saja. Konsultasikan dengan dokter atau ahli gizi untuk saran medis pribadi. Dirancang oleh Mahasiswa Gizi, Universitas Tadulako / Fakultas Kesehatan Masyarakat.</p>
+            <button onclick="closeDisclaimer()">Saya Mengerti</button>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">PCOS Sehat Indonesia</div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="login.html">Login/Dashboard</a></li>
+                <li><a href="edukasi.html">Edukasi</a></li>
+                <li><a href="diet.html">Diet Personal</a></li>
+                <li><a href="resep.html">Resep Sehat</a></li>
+                <li><a href="pelacakan.html">Pelacakan</a></li>
+                <li><a href="sumberdaya.html">Sumber Daya</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+            </ul>
+            <button id="theme-toggle" onclick="toggleTheme()">🌙 Tema Gelap</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Selamat Datang di PCOS Sehat Indonesia</h1>
+            <p>Aplikasi edukasi interaktif untuk panduan gizi dan gaya hidup sehat bagi wanita Indonesia dengan PCOS. Kelola gejala melalui diet rendah GI, olahraga, dan pelacakan harian.</p>
+            <div class="cta-buttons">
+                <button onclick="window.location.href='edukasi.html'">Mulai Edukasi</button>
+                <button onclick="window.location.href='login.html'">Buat Profil</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Fitur Unggulan</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Modul Edukasi</h3>
+                    <p>Quiz interaktif dan video tentang PCOS & gizi.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Diet Personal</h3>
+                    <p>Kalkulator BMI dan rekomendasi menu harian personal.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Bank Resep</h3>
+                    <p>Resep sehat berbasis bahan lokal Indonesia.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Pelacakan</h3>
+                    <p>Log makanan, gejala, dan grafik progres.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Universitas Tadulako. Semua hak dilindungi. | <button onclick="clearAllData()">Clear Data Lokal</button></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

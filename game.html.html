@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game: PCOS Food Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header sama, dengan link ke game di nav (sudah ada) -->
+    <header><!-- Copy nav dari edukasi.html --></header>
+
+    <main>
+        <h1>Game Interaktif: PCOS Food Challenge</h1>
+        <p>Pilih makanan sehat untuk PCOS! Setiap pilihan benar dapat poin. Target: 80 poin untuk menang. Fokus gizi Indonesia (tempe, sayur vs gula tinggi).</p>
+        <div id="game-stats">
+            <p>Skor: <span id="score">0</span> | Level: <span id="level">1 (Pemula)</span> | Ronde: <span id="round">0/10</span></p>
+            <div id="timer" style="font-size: 1.2rem; color: var(--primary-color);">Waktu: 30 detik</div>
+        </div>
+
+        <section id="game-section" class="quiz">
+            <div id="game-question">
+                <!-- Pertanyaan game di-generate via JS -->
+            </div>
+            <div id="options-container"></div>
+            <button id="start-game-btn" onclick="startGame()">Mulai Game</button>
+            <button onclick="resetGame()">Reset Game</button>
+        </section>
+
+        <section id="game-result" style="display: none;" class="rekomendasi">
+            <h2 id="game-result-title">Selamat! Hasil Game Anda</h2>
+            <p id="game-score"></p>
+            <div id="game-feedback"></div>
+            <button onclick="startGame()">Main Lagi</button>
+        </section>
+    </main>
+
+    <footer><!-- Copy --></footer>
+    <script src="script.js"></script>
+</body>
+</html>

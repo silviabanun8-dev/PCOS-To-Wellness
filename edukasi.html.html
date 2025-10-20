@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi PCOS - Quiz Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header sama seperti index.html (copy nav) -->
+    <header>
+        <nav>
+            <div class="logo">PCOS Sehat Indonesia</div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="login.html">Login/Dashboard</a></li>
+                <li><a href="edukasi.html">Edukasi</a></li>
+                <li><a href="diet.html">Diet Personal</a></li>
+                <li><a href="resep.html">Resep Sehat</a></li>
+                <li><a href="game.html">Game Interaktif</a></li> <!-- Baru: Link ke game -->
+                <li><a href="pelacakan.html">Pelacakan</a></li>
+                <li><a href="sumberdaya.html">Sumber Daya</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+            </ul>
+            <button id="theme-toggle" onclick="toggleTheme()">🌙 Tema Gelap</button>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Modul Edukasi Interaktif: Quiz PCOS & Gizi</h1>
+        <p>Pelajari PCOS melalui quiz ini. Jawab 5 pertanyaan untuk dapat skor dan tips!</p>
+        <div id="progress-bar" style="width: 100%; background: #ddd; height: 20px; border-radius: 10px; margin: 1rem 0;">
+            <div id="progress-fill" style="width: 0%; background: var(--primary-color); height: 100%; border-radius: 10px; transition: width 0.3s;"></div>
+        </div>
+        
+        <section id="quiz-section" class="quiz">
+            <div id="question-container">
+                <!-- Pertanyaan akan di-generate via JS -->
+            </div>
+            <button id="next-btn" onclick="nextQuestion()" disabled>Next</button>
+            <button id="submit-btn" onclick="submitQuiz()" style="display: none;">Submit Quiz</button>
+            <button onclick="resetQuiz()">Reset Quiz</button>
+        </section>
+
+        <section id="result-section" style="display: none;" class="rekomendasi">
+            <h2 id="result-title">Hasil Quiz Anda</h2>
+            <p id="result-score"></p>
+            <div id="result-feedback"></div>
+            <button onclick="startQuiz()">Ulangi Quiz</button>
+        </section>
+
+        <section>
+            <h2>Video Edukasi Tambahan</h2>
+            <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_PCOS" frameborder="0" allowfullscreen></iframe> <!-- Ganti dengan video nyata, misal dari channel Kemenkes -->
+            <p>Disclaimer: Quiz ini edukatif. Konsultasikan dokter untuk diagnosis PCOS.</p>
+        </section>
+    </main>
+
+    <footer><!-- Copy dari index.html --></footer>
+    <script src="script.js"></script>
+</body>
+</html>
